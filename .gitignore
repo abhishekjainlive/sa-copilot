@@ -1,0 +1,15 @@
+# Secrets - NEVER commit your real keys
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS / editor
+.DS_Store
+
+# Logs / generated output
+*.log
+output/
